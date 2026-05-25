@@ -1,0 +1,12 @@
+# Core LangChain stack
+langchain>=0.3.0
+langchain-community>=0.3.0
+langchain-core>=0.3.0
+langchain-ollama>=0.2.0
+
+# Data handling
+datasets>=2.20.0
+pandas>=2.0.0
+
+# Web search (no API key needed)
+ddgs>=0.1.0
