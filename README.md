@@ -145,7 +145,6 @@ Change the Ollama model or base URL in `tools/*.py` and `agent.py`:
 ```python
 llm = ChatOllama(
     model="gemma4:e4b",        # change model here
-    base_url="http://localhost:11434",  # default Ollama URL
     temperature=0,
 )
 ```
